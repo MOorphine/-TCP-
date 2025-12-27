@@ -1,0 +1,7 @@
+软件运行步骤：
+1、先下载依赖（终端执行）：
+pip install -r requirements.txt
+2、利用配套的数据库脚本创建对应的数据库
+3、运行服务端：Service.py
+4、运行后端代码：backend_websocket.py
+5、运行客户端代码：client.py
